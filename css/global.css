@@ -1,0 +1,29 @@
+:root {
+    --yt-red: #ff0000;
+    --white: #ffffff;
+    --black: #0f0f0f;
+    --almost-black: #0f0f0f;
+    --light-gray: #f2f2f2;
+    --border-color: #e5e5e5;
+
+    --bg-color: var(--white);
+    --text-color: var(--black);
+    --nav-bg: var(--white);
+    --sidebar-bg: var(--white);
+    --search-bg: var(--white);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Roboto', Arial, sans-serif;
+}
+.user-profile {
+    width: 32px;
+    height: 32px;
+    background-color: #5c6bc0;
+    border-radius: 50%;
+    cursor: pointer;
+}
