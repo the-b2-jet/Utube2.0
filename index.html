@@ -9,16 +9,35 @@
     <header class="header">
         <div class="left-section">
                 <button class="menu-btn">☰</button>
-                <span class="logo">Utube</span>
+                <span class="logo">YouTube</span>
             </div>
-            <div class="middle-section">
-                <input type="text" class="search-bar" placeholder="Search">
-                <button class="search-btn">🔍</button>
+            <div class="nav-center">
+                <div class="search-box">
+                    <input type="text" placeholder="Search" id="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <button class="mic-btn">🎙️</button>
             </div>
-            <div class="right-section">
-        </div>
+            <div class="nav-right">
+                <button id="theme-toggle" class="icon-btn" title="Toggle Light/Dark Mode">🌓</button>
+                <button class="icon-btn">🔔</button>
+                <div class="user-profile"></div>
+            </div>
     </header>
 
-    <script src="js/main.js"></script>
+    <main class="main-content">
+        <aside class="sidebar">
+            <a href="index.html" class="sidebar-item active"><span>🏠</span> Home</a>
+            <a href="#" class="sidebar-item"><span>🔥</span> Trending</a>
+            <a href="#" class="sidebar-item"><span>📺</span> Subscriptions</a>
+            <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 10px 0;">
+            <a href="#" class="sidebar-item"><span>📚</span> Library</a>
+            <a href="#" class="sidebar-item"><span>🕒</span> History</a>
+        </aside>
+
+        <section class="video-grid" id="video-grid">
+            </section>
+    </main>
+
 </body>
 </html>
