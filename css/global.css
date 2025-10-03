@@ -18,6 +18,16 @@ body {
     background-color: var(--bg-color);
     color: var(--text-color);
     font-family: 'Roboto', Arial, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+body.dark-theme {
+    --bg-color: #0f0f0f;
+    --text-color: #ffffff;
+    --nav-bg: #0f0f0f;
+    --sidebar-bg: #0f0f0f;
+    --search-bg: #121212;
+    --border-color: #3f3f3f;
+    --light-gray: #272727;
 }
 .user-profile {
     width: 32px;
