@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Utube 2.0</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/watch.css">
+</head>
+<body>
+    
+    <header class="header">
+        <div class="left-section">
+                <button class="menu-btn">☰</button>
+                <span class="logo">Utube 2.0</span>
+            </div>
+            <div class="nav-center">
+                <div class="search-box">
+                    <input type="text" placeholder="Search" id="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <button class="mic-btn">🎙️</button>
+            </div>
+            <div class="nav-right">
+                <button id="theme-toggle" class="icon-btn" title="Toggle Light/Dark Mode">🌓</button>
+                <button class="icon-btn">🔔</button>
+                <div class="user-profile"></div>
+            </div>
+    </header>
+    <main class="watch-container">
+    <section class="video-main">
+        <div id="player-slot" class="player-placeholder">
+            </div>
+        <div class="video-details">
+            <h1 id="watch-title">Video Title</h1>
+            <div class="stats-row">
+                <div class="left-stats">
+                    <span id="watch-views">0 views</span> • <span id="watch-date">Date</span>
+                </div>
+                <div class="right-actions">
+                    <button>👍 Like</button>
+                    <button>👎 Dislike</button>
+                    <button>➡️ Share</button>
+                </div>
+            </div>
+            <hr>
+            <div class="channel-info">
+                <div class="channel-icon"></div>
+                <div class="channel-meta">
+                    <h4 id="watch-channel">Channel Name</h4>
+                    <p>1.2M subscribers</p>
+                </div>
+                <button class="sub-btn">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <aside class="watch-sidebar" id="suggested-list">
+        </aside>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/player-logic.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
