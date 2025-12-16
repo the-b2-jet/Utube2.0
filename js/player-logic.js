@@ -15,8 +15,20 @@ document.addEventListener('DOMContentLoaded', () => {
         if (titleEl) titleEl.innerText = video.title;
         if (viewsEl) viewsEl.innerText = `${video.views} • ${video.postedAt}`;
         if (chanEl) chanEl.innerText = video.channelName;
-        if (playerEl) playerEl.innerHTML = `<h2 style="color:white;">Now Playing: ${video.id}</h2>`;
-
+        if (playerEl) {
+    playerEl.innerHTML = `
+        <iframe 
+            width="100%" 
+            height="100%" 
+            src="https://www.youtube.com/embed/${video.yt_id}?autoplay=1" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen
+            style="border-radius: 12px;">
+        </iframe>
+    `;
+}
         setupInteractions(video.id, video.channelName);
         renderSuggestions();
     } else {

@@ -157,7 +157,7 @@ body.dark-theme {
 .search-btn {
     width: 64px;
     height: 100%;
-    background-color: var(--light-gray);
+    background-color: var(--search-bg);
     border: none;
     border-left: 1px solid var(--border-color);
     cursor: pointer;
@@ -168,14 +168,14 @@ body.dark-theme {
     transition: background-color 0.2s;
 }
 .search-btn:hover {
-    background-color: #e0e0e0;
+    background-color: #1d1d1d;
 }
 .mic-btn {
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    border: none;
-    background-color: var(--light-gray);
+    border: 1px solid var(--border-color);
+    background-color: var(--search-bg);
     cursor: pointer;
     font-size: 18px;
 }
