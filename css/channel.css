@@ -1,0 +1,57 @@
+.channel-content {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+}
+
+.channel-banner {
+    width: 100%;
+    height: 200px;
+    background-color: var(--light-gray);
+    background-size: cover;
+    background-position: center;
+}
+
+.channel-header {
+    padding: 16px 40px;
+    display: flex;
+    align-items: center;
+}
+
+.channel-header-left {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+#chan-logo {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.chan-details h1 { font-size: 36px; margin-bottom: 4px; }
+.chan-details p { color: gray; font-size: 14px; margin-bottom: 8px; }
+
+.channel-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--border-color);
+    padding: 0 40px;
+    gap: 24px;
+}
+
+.tab {
+    background: none;
+    border: none;
+    padding: 12px 0;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    color: gray;
+    border-bottom: 2px solid transparent;
+}
+
+.tab.active {
+    color: var(--text-color);
+    border-bottom: 2px solid var(--text-color);
+}

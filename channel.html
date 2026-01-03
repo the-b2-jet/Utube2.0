@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Channel - Utube 2.0</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/feed.css">
+    <link rel="stylesheet" href="css/channel.css">
+</head>
+<body>
+        
+    <header class="header">
+        <div class="left-section">
+                <button class="menu-btn">☰</button>
+                <span class="logo">Utube 2.0</span>
+            </div>
+            <div class="nav-center">
+                <div class="search-box">
+                    <input type="text" placeholder="Search" id="search-input">
+                    <button class="search-btn">🔍</button>
+                </div>
+                <button class="mic-btn">🎙️</button>
+            </div>
+            <div class="nav-right">
+                <button id="theme-toggle" class="icon-btn" title="Toggle Light/Dark Mode">🌓</button>
+                <button class="icon-btn">🔔</button>
+                <div class="user-profile"></div>
+            </div>
+    </header>
+
+    <main class="main-content">
+        <aside class="sidebar">
+            <a href="index.html" class="sidebar-item active"><span>🏠</span> Home</a>
+            <a href="#" class="sidebar-item"><span>🔥</span> Trending</a>
+            <a href="#" class="sidebar-item"><span>📺</span> Subscriptions</a>
+            <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 10px 0;">
+            <a href="#" class="sidebar-item"><span>📚</span> Library</a>
+            <a href="#" class="sidebar-item"><span>🕒</span> History</a>
+        </aside>
+
+        <section class="video-grid" id="video-grid">
+            </section>
+    </main>
+    
+    <div class="main-layout">
+        <main class="channel-content">
+            <div class="channel-banner" id="channel-banner"></div>
+
+            <div class="channel-header">
+                <div class="channel-header-left">
+                    <img id="chan-logo" src="" alt="logo">
+                    <div class="chan-details">
+                        <h1 id="chan-name">Channel Name</h1>
+                        <p id="chan-stats">@handle • 1.2M subscribers • 150 videos</p>
+                        <p id="chan-desc">Description snippet goes here...</p>
+                        <button id="sub-btn" class="sub-btn">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="channel-tabs">
+                <button class="tab active">Home</button>
+                <button class="tab">Videos</button>
+                <button class="tab">Playlists</button>
+                <button class="tab">About</button>
+            </div>
+
+            <div class="video-grid" id="channel-video-grid">
+                </div>
+        </main>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/channel-logic.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
