@@ -4,6 +4,12 @@
     margin: 0 auto;
     padding: 24px;
     gap: 24px;
+    transition: margin-left 0.2s ease-in-out;
+    margin-left: 0;
+}
+
+.sidebar:not(.collapsed) + .watch-container {
+    margin-left: 240px;
 }
 
 .video-main {

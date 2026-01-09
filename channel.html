@@ -11,22 +11,24 @@
 <body>
         
     <header class="header">
-        <div class="left-section">
-                <button class="menu-btn">☰</button>
-                <span class="logo">Utube 2.0</span>
+        <div class="nav-left">
+            <button class="menu-btn icon-btn">☰</button>
+            <a href="index.html" class="logo">Utube <span>2.0</span></a>
+        </div>
+
+        <div class="nav-center">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search">
+                <button class="search-btn" id="search-trigger">🔍</button>
             </div>
-            <div class="nav-center">
-                <div class="search-box">
-                    <input type="text" placeholder="Search" id="search-input">
-                    <button class="search-btn">🔍</button>
-                </div>
-                <button class="mic-btn">🎙️</button>
-            </div>
-            <div class="nav-right">
-                <button id="theme-toggle" class="icon-btn" title="Toggle Light/Dark Mode">🌓</button>
-                <button class="icon-btn">🔔</button>
-                <div class="user-profile"></div>
-            </div>
+            <button class="mic-btn icon-btn">🎙️</button>
+        </div>
+
+        <div class="nav-right">
+            <button id="theme-toggle" class="icon-btn">🌓</button>
+            <button class="icon-btn">🔔</button>
+            <div class="user-profile"></div>
+        </div>
     </header>
 
     <main class="main-content">
@@ -42,7 +44,7 @@
         <section class="video-grid" id="video-grid">
             </section>
     </main>
-    
+
     <div class="main-layout">
         <main class="channel-content">
             <div class="channel-banner" id="channel-banner"></div>

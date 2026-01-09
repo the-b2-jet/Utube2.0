@@ -19,13 +19,17 @@ if (themeToggle) {
 
 const menuBtn = document.querySelector('.menu-btn');
 const sidebar = document.querySelector('.sidebar');
-const videoGrid = document.querySelector('.video-grid');
 
 if (menuBtn && sidebar) {
-    menuBtn.addEventListener('click', () => {
+    menuBtn.onclick = () => {
         sidebar.classList.toggle('collapsed');
-        if (videoGrid) {
-            videoGrid.classList.toggle('expand');
+        
+        const mainContent = document.querySelector('.video-grid') || 
+                            document.querySelector('.watch-container') || 
+                            document.querySelector('.channel-content');
+        
+        if (mainContent) {
+            mainContent.classList.toggle('expand');
         }
-    });
+    };
 }
