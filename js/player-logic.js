@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         if (titleEl) titleEl.innerText = video.title;
         if (viewsEl) viewsEl.innerText = `${video.views} • ${video.postedAt}`;
-        if (chanEl) chanEl.innerText = video.channelName;
+        if (chanEl) chanEl.innerHTML = `<p style="font-size: 20px; font-style: bold;" class="chan-link" onclick="event.stopPropagation(); window.location.href='channel.html?name=${encodeURIComponent(video.channelName)}'">${video.channelName}</p>`;
         if (playerEl) {
     playerEl.innerHTML = `
         <iframe 
@@ -28,6 +28,14 @@ document.addEventListener('DOMContentLoaded', () => {
             style="border-radius: 12px;">
         </iframe>
     `;
+
+    const avatarEl = document.getElementById('watch-avatar');
+
+    if (avatarEl && video.channel_avatar) {
+        avatarEl.innerHTML = `<img src="${video.channel_avatar}" style="width:100%; height:100%; object-fit:cover;">`;
+    } else if (avatarEl) {
+        avatarEl.style.backgroundColor = "#5c6bc0";
+    }
 }
         setupInteractions(video.id, video.channelName);
         renderSuggestions();

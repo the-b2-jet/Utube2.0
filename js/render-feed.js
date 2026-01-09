@@ -24,8 +24,9 @@ function renderVideos() {
                 <div class="channel-icon" style="background-color: #ccc;"></div>
                 <div class="details">
                     <h3>${video.title}</h3>
-                    <p>${video.channelName}</p>
+                    <p class="chan-link" onclick="event.stopPropagation(); window.location.href='channel.html?name=${encodeURIComponent(video.channelName)}'">${video.channelName}</p>
                     <p>${video.views} • ${video.postedAt}</p>
+
                 </div>
             </div>`;
 
