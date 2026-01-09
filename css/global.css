@@ -179,3 +179,33 @@ body.dark-theme {
     cursor: pointer;
     font-size: 18px;
 }
+
+.chan-link, #watch-channel {
+    color: #606060;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease, text-decoration 0.2s ease;
+    display: inline-block;
+}
+
+.chan-link:hover, #watch-channel:hover {
+    color: #0f0f0f; 
+    text-decoration: underline;
+}
+
+.chan-link:active, #watch-channel:active {
+    transform: scale(0.98);
+    color: #000;
+}
+
+body.dark-theme .chan-link, 
+body.dark-theme #watch-channel {
+    color: #aaa;
+}
+
+body.dark-theme .chan-link:hover, 
+body.dark-theme #watch-channel:hover {
+    color: #fff;
+}
