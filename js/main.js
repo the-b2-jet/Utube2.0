@@ -33,3 +33,26 @@ if (menuBtn && sidebar) {
         }
     };
 }
+
+const searchInput = document.getElementById('search-input');
+
+if (searchInput) {
+    searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase().trim();
+        
+        const filteredVideos = videoDatabase.filter(video => 
+            video.title.toLowerCase().includes(query) || 
+            video.channelName.toLowerCase().includes(query)
+        );
+
+        if (window.renderVideos && document.getElementById('video-grid')) {
+            window.renderVideos(filteredVideos);
+        }
+    });
+
+    searchInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+            e.preventDefault();
+        }
+    });
+}

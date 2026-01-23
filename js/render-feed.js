@@ -1,34 +1,38 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const videoGrid = document.getElementById('video-grid');
-    if (videoGrid) {
-        renderVideos();
+    if (document.getElementById('video-grid')) {
+        renderVideos(videoDatabase); 
     }
 });
 
-function renderVideos() {
+function renderVideos(videosToRender) {
     const videoGrid = document.getElementById('video-grid');
+    if (!videoGrid) return;
+
     videoGrid.innerHTML = ''; 
 
-    videoDatabase.forEach(video => {
+    videosToRender.forEach(video => {
         const card = document.createElement('div');
         card.className = 'video-card';
         
         const thumb = video.thumbnail || 'https://via.placeholder.com/320x180?text=No+Thumbnail';
+        const avatar = video.channel_avatar || 'https://via.placeholder.com/36';
         
         card.innerHTML = `
             <div class="thumbnail-container">
-                <img src="${thumb}" alt="${video.title}">
+                <img src="${thumb}" alt="thumbnail">
                 <div class="duration-badge">${video.duration}</div>
             </div>
             <div class="video-info">
-                <div class="channel-icon" style="background-color: #ccc;"></div>
+                <div class="channel-icon">
+                    <img src="${avatar}" style="width:100%; height:100%; object-fit:cover;">
+                </div>
                 <div class="details">
                     <h3>${video.title}</h3>
-                    <p class="chan-link" onclick="event.stopPropagation(); window.location.href='channel.html?name=${encodeURIComponent(video.channelName)}'">${video.channelName}</p>
+                    <p class="chan-link">${video.channelName}</p>
                     <p>${video.views} • ${video.postedAt}</p>
-
                 </div>
-            </div>`;
+            </div>
+        `;
 
         card.addEventListener('click', () => {
             window.location.href = `watch.html?id=${video.id}`;
@@ -37,3 +41,5 @@ function renderVideos() {
         videoGrid.appendChild(card);
     });
 }
+
+window.renderVideos = renderVideos;
